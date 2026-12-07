@@ -10,8 +10,8 @@ A pasta `RMarkdown` contém três ficheiros R Markdown (.Rmd), que permitem repr
 Esta pasta contém também o ficheiro `tesla_options.xlsx`, com os dados de opções e as taxas de juro utilizadas na calibração, incluindo os cálculos de interpolação.
 
 A pasta `Resultados` contém os documentos Markdown (.md) gerados a partir dos respetivos ficheiros R Markdown, permitindo consultar diretamente o código, os resultados numéricos e os gráficos, sem necessidade de executar o código:
-- [01 — Estimadores de volatilidade e simulação GBM](Resultados/01_estimadores_e_simulacao_gbm.md)
-- [02 — Modelos de volatilidade estocástica](Resultados/02_modelos_SV.md)
-- [03 — Calibração do modelo de Heston](Resultados/03_calibracao_heston.md)
+- [01 — Estimadores de Volatilidade e Simulação GBM](Resultados/01_estimadores_e_simulacao_gbm.md)
+- [02 — Modelos de Volatilidade Estocástica](Resultados/02_modelos_SV.md)
+- [03 — Calibração do Modelo de Heston](Resultados/03_calibracao_heston.md)
 
 As respetivas pastas de figuras contêm os gráficos gerados durante a execução dos documentos.
